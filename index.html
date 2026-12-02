@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An interactive, fictional walkthrough of an invoice handoff from Outlook to a verified Xero draft.">
+<title>Invoice in motion · Shawn7702</title>
+<link rel="stylesheet" href="./demo.css">
+<script defer src="./demo.js"></script>
+</head>
+<body>
+<header class="mast"><div><span class="mark" aria-hidden="true">↳</span> Shawn7702 <span class="muted">/ Case study</span></div><a href="https://github.com/Shawn7702/invoice-workflow-case-study">View source</a></header>
+<main>
+<section class="intro"><p class="kicker">ACCOUNTS PAYABLE · INTERACTIVE DEMO</p><h1>Invoice in motion.</h1><p>Follow one supplier email to a verified Xero draft. See what runs automatically and where people make the call.</p></section>
+<section aria-labelledby="demo-title" class="workbench">
+<div class="toolbar"><div><h2 id="demo-title">Follow the invoice</h2><span class="muted">SAMPLE-042 · Fictional data</span></div><label>Scenario <select id="scenario"><option value="normal">Standard handoff</option><option value="duplicate">Duplicate PDF</option><option value="revision">Revised invoice</option><option value="timeout">Xero response lost</option></select></label></div>
+<div class="workspace">
+<nav aria-label="Invoice workflow"><ol id="lanes">
+<li><span>01</span><div><b>Email intake</b><small>Outlook · Python</small></div><i>Auto</i></li>
+<li><span>02</span><div><b>Read &amp; upload</b><small>LLM · monday.com</small></div><i>Auto</i></li>
+<li><span>03</span><div><b>Review &amp; release</b><small>Projects · Finance</small></div><i>People</i></li>
+<li><span>04</span><div><b>Verify &amp; write back</b><small>Make · Xero · monday.com</small></div><i>Auto</i></li>
+</ol></nav>
+<div class="stage">
+<div class="details" aria-live="polite" aria-atomic="true"><div class="stage-head"><span id="system" class="kicker"></span><span id="status" class="badge"></span></div><h3 id="heading"></h3><p id="detail"></p><dl id="facts"></dl></div>
+<div class="buttons"><button id="action" type="button">Next step</button><button id="play" type="button" class="secondary">Play workflow</button><button id="reset" type="button" class="quiet">Reset</button></div>
+</div>
+</div>
+<div class="trace"><details><summary>Event log <span id="count"></span></summary><ol id="events"></ol></details><span>Simulation only · no live integrations</span></div>
+</section>
+<aside>LLM extraction is illustrated with preset fields, not a live model call. A verified draft is not an approval, payment, or reconciliation.</aside>
+<noscript>Enable JavaScript to run the walkthrough. The source repository also has an offline Python demo.</noscript>
+</main>
+</body></html>

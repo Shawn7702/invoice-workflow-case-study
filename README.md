@@ -2,7 +2,15 @@
 
 An accounts payable integration case study by **Shawn7702**. I led the delivery of a workflow that project and finance teams use to move supplier invoices from Outlook into monday.com and then into Xero. Finance retains control of when a bill enters the ledger. A file delivered twice, a revised invoice, and a lost API response each require a different decision.
 
-**Try it in under a minute.** The [offline demonstration](workflow.py) generates a fictional invoice PDF, receives it twice, and loses the reply after creating a draft. Run it to see whether a retry creates a second bill. Python 3.9+ with SQLite is sufficient.
+**[Try the interactive workflow](https://shawn7702.github.io/invoice-workflow-case-study/)**
+
+[![Animated preview: supplier email, attachment extraction, monday.com review, Finance release, and verified Xero draft](invoice-workflow.gif)](https://shawn7702.github.io/invoice-workflow-case-study/)
+
+Follow a fictional invoice through email intake, attachment and field extraction, board upload, project and finance review, then Make validation, Xero draft verification and board write-back. Switch between the normal handoff, duplicate attachment, revised invoice and lost Xero response. The browser runs a local simulation: extraction values are preset, nothing is uploaded, and no external systems are called.
+
+## Run the Python demo
+
+The [offline demonstration](workflow.py) generates a fictional invoice PDF, receives it twice, and loses the reply after creating a draft. Run it to see whether a retry creates a second bill. Python 3.9+ with SQLite is sufficient.
 
 ```sh
 python3 workflow.py
