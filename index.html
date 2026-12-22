@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An interactive demo of invoice automation, from a supplier email to a verified draft bill. Sample data only.">
+<title>Invoice in motion | Yi Xia (Sean)</title>
+<link rel="stylesheet" href="./demo.css">
+<script defer src="./demo.js"></script>
+</head>
+<body>
+<header class="mast"><a class="home" href="https://shawn7702.github.io/"><span class="mark" aria-hidden="true">↳</span> Yi Xia (Sean)</a><a href="https://github.com/Shawn7702/invoice-workflow-case-study">View source</a></header>
+<main>
+<section class="intro"><p class="kicker">ACCOUNTS PAYABLE · DEMO</p><h1>Invoice in motion.</h1><p>Follow a sample invoice from a supplier email to a verified draft bill. See what runs automatically and where people make the call.</p></section>
+<section aria-labelledby="demo-title" class="workbench">
+<div class="toolbar"><div><h2 id="demo-title">Follow the invoice</h2><span class="muted">SAMPLE-042</span></div><label>Scenario <select id="scenario"><option value="normal">Standard path</option><option value="duplicate">Duplicate PDF</option><option value="revision">Revised invoice</option><option value="timeout">Reply lost</option></select></label></div>
+<div class="workspace">
+<nav aria-label="Invoice workflow"><ol id="lanes">
+<li><span>01</span><div><b>Email intake</b><small>Inbox · Python</small></div><i>Auto</i></li>
+<li><span>02</span><div><b>Read &amp; check</b><small>LLM · Review list</small></div><i>Auto</i></li>
+<li><span>03</span><div><b>Review &amp; approve</b><small>Reviewer · Finance</small></div><i>People</i></li>
+<li><span>04</span><div><b>Save &amp; verify</b><small>Accounting software</small></div><i>Auto</i></li>
+</ol></nav>
+<div class="stage">
+<div class="details" aria-live="polite" aria-atomic="true"><div class="stage-head"><span id="system" class="kicker"></span><span id="status" class="badge"></span></div><h3 id="heading"></h3><p id="detail"></p><dl id="facts"></dl></div>
+<div class="buttons"><button id="action" type="button">Next step</button><button id="play" type="button" class="secondary">Play workflow</button><button id="reset" type="button" class="quiet">Reset</button></div>
+</div>
+</div>
+<div class="trace"><details><summary>Event log <span id="count"></span></summary><ol id="events"></ol></details></div>
+</section>
+<aside>This is a demonstration. Every name, amount and file is made up, and nothing connects to a live system.</aside>
+<noscript>Enable JavaScript to run the walkthrough. The source repository also has an offline Python example.</noscript>
+</main>
+</body></html>
